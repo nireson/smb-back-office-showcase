@@ -44,7 +44,7 @@ Hosting and database prices checked 9 December 2026; the providers' own pricing 
 
 ## Your data
 
-- Your data lives in your own database, separate from every other business.
+- Your data lives in your own database.
 - You can take it with you at any time: every report downloads as CSV, your settings export as a file, and the whole database as a standard Postgres backup.
 - Backups are scheduled during setup, and we write down where they go and who keeps them.
 - Passwords are stored hashed, and keys for payments, email and texts are kept as encrypted secrets in the hosting platform, never in the database or in code.

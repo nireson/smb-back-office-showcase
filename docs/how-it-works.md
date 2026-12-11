@@ -44,7 +44,7 @@ flowchart LR
 
 ## Why it's built this way
 
-- **One copy per business,** rather than one big shared system. Each business's data lives in its own database, so nothing can leak between them, each can be backed up, moved or shut down on its own, and a busy month at one business can't slow down another.
+- **One copy per business,** rather than one big shared system. Each business's data lives in its own database, so it can be backed up, moved or shut down on its own, and a busy month at one business can't slow down another.
 - **Settings, not custom code.** The four templates differ only in settings. A new kind of business starts from the nearest template and is adjusted, so every client runs the same tested code.
 - **Every outside service has a stand-in.** Payments, email, texts and calendars each sit behind a small connector with an offline version. The full test suite and the public demo run without touching a real provider, and a business can start before every account is ready.
 - **Optional AI, with a safe fallback.** Requests are sorted to a service by keyword rules from the business's own settings. Optionally, Claude can do the sorting, rate urgency and write a one-line summary for the owner. If the model is unavailable or gives an answer that doesn't match the price list, the keyword rules take over, so a new request is never stuck.

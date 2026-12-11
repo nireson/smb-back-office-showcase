@@ -35,7 +35,7 @@ The system runs that loop for them, and does the routine steps on its own: it ac
 
 ## One system, set up per business
 
-Every business gets its own copy with its own database, address and branding. Nothing is shared between businesses. It starts from one of four templates and is then changed to fit:
+Each copy has its own web address and branding. It starts from one of four templates and is then changed to fit:
 
 | | Trades and home services | Salons and studios | Professional services | Makers and retail |
 |---|---|---|---|---|
